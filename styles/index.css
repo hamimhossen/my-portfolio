@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 header {
-    max-width: 1000px;
+    max-width: 1020px;
     margin: 0 auto;
 }
 /* header style */
@@ -37,10 +37,14 @@ header {
 /* hero section style */
 .hero {
     font-family: "work sans", sans-serif;
+    margin-bottom: 70px;
 }
 .hero-container {
     display: flex;
     justify-content: space-between;
+}
+.image-container {
+    display: flex;
 }
 .hero-image {
     width: 420px;
@@ -62,6 +66,7 @@ header {
     font-size: 15px;
     opacity: 0.8;
     margin-bottom: 23px;
+    width: 550px;
 }
 .btn1 {
     color: white;
@@ -81,4 +86,138 @@ header {
     border: none;
     padding: 13px 25px;
     border-radius: 5px;
+}
+
+/* about section style */
+.about {
+    max-width: 780px;
+    margin: 0 auto;
+    font-family: "work sans", sans-serif;
+    background-color: aliceblue;
+    padding: 55px;
+    border-radius: 5px;
+    margin-bottom: 70px;
+}
+.about-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.about-description {
+    text-align: center;
+    margin: auto;
+    margin-bottom: 25px;
+}
+.about-container {
+    display: flex;
+    width: 700px;
+    justify-content: space-between;
+    margin: auto;
+}
+.card-title {
+    text-align: center;
+    margin-bottom: 0;
+    opacity: 0.7;
+}
+.card-name {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* skills section design */
+.skills {
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: "work sans", sans-serif;
+}
+.skills-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+.skill-image {
+    width: 70px;
+    height: 70px;
+    padding-top: 20px;
+}
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    justify-content: space-evenly;
+}
+.skills-card {
+    border: 2px solid black;
+    width: 200px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #334155;
+    border: none;
+    border-radius: 8px;
+}
+.skill-name {
+    text-align: center;
+    color: white;
+}
+
+/* responsive design for mobile device */
+@media screen and (max-width: 576px) {
+    #header {
+        flex-direction: column;
+    }
+    .hero-container {
+        flex-direction: column;
+    }
+    .header-title {
+        margin: auto;
+    }
+    .hero-description {
+        width: 360px;
+    }
+    .image-container {
+        justify-content: center;
+    }
+    .hero-image {
+        width: 300px;
+        height: 300px;
+        margin-top: 40px;
+    }
+    .list-item > ul {
+        gap: 6px;
+        padding: 8px;
+        justify-content: space-evenly;
+    }
+    #header {
+        margin-bottom: 10px;
+    }
+    .hero-title-1 {
+        font-size: 38px;
+    }
+    .btn1 {
+        padding: 13px;
+    }
+    .btn2 {
+        padding: 13px;
+    }
+    .about-container {
+        flex-direction: column;
+        width: 150px;
+        margin: auto;
+    }
+    .about {
+        padding: 20px;
+    }
+    .card-name {
+        text-align: center;
+    }
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .skills-card {
+        width: 170px;
+    }
 }
